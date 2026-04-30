@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Phishing Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="page-header">
+      <p class="eyebrow">Admin Panel</p>
+      <h1>Admin Dashboard - Phishing Detector</h1>
+    </header>
+
+    <section class="panel">
+      <form id="scanForm" class="scan-form">
+        <label for="urlInput">Website URL</label>
+        <div class="input-row">
+          <input id="urlInput" type="text" placeholder="https://example.com" required>
+          <button id="scanButton" type="submit">Scan</button>
+        </div>
+      </form>
+
+      <div id="message" class="message"></div>
+    </section>
+
+    <section id="resultSection" class="panel result-panel hidden">
+      <div class="section-title">
+        <h2>Scan Result</h2>
+        <span id="statusBadge" class="badge">Ready</span>
+      </div>
+
+      <div class="result-grid">
+        <p>
+          <span>Status</span>
+          <strong id="statusText">-</strong>
+        </p>
+        <p>
+          <span>Risk Score</span>
+          <strong id="riskScore">-</strong>
+        </p>
+        <p>
+          <span>Confidence</span>
+          <strong id="confidenceText">-</strong>
+        </p>
+      </div>
+
+      <h3>Reasons</h3>
+      <ul id="reasonsList"></ul>
+    </section>
+
+    <section class="panel">
+      <div class="section-title">
+        <h2>Recent Scans</h2>
+        <button id="refreshButton" class="secondary-button" type="button">Refresh</button>
+      </div>
+
+      <div id="recentScans" class="scan-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

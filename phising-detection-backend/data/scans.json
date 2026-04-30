@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://chatgpt.com/c/69f33717-0204-83ea-87d9-bcc77aa2ff00",
+    "riskScore": 15,
+    "status": "safe",
+    "confidence": "high",
+    "timestamp": "2026-04-30T13:36:33.516Z"
+  },
+  {
+    "url": "https://www.w3schools.com/python/python_functions.asp",
+    "riskScore": 5,
+    "status": "safe",
+    "confidence": "high",
+    "timestamp": "2026-04-30T13:36:44.400Z"
+  },
+  {
+    "url": "https://google.com",
+    "riskScore": 15,
+    "status": "safe",
+    "confidence": "high",
+    "timestamp": "2026-04-30T13:37:46.952Z"
+  }
+]

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Phishing Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <p class="eyebrow">URL Safety</p>
+        <h1>Phishing Detector</h1>
+      </div>
+      <span id="statusDot" class="status-dot neutral"></span>
+    </header>
+
+    <p id="currentUrl" class="current-url">Loading current tab...</p>
+    <button id="scanBtn" type="button">Scan Current Site</button>
+
+    <section id="result" class="result hidden">
+      <div class="score-row">
+        <div>
+          <p class="label">Risk</p>
+          <strong id="riskScore">--</strong>
+        </div>
+        <div>
+          <p class="label">Trust</p>
+          <strong id="trustScore">--</strong>
+        </div>
+        <span id="statusBadge" class="badge">Ready</span>
+      </div>
+
+      <div class="meta-grid">
+        <p><span>Domain age</span><strong id="domainAge">Unknown</strong></p>
+        <p><span>Blacklist</span><strong id="blacklist">Unknown</strong></p>
+      </div>
+
+      <ul id="reasons"></ul>
+    </section>
+
+    <p id="message" class="message"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
